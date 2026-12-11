@@ -4,7 +4,7 @@
 
 | 순서 | 문제 번호 | 문제 | 난이도 | 완료 |
 |---|---|---|---|---|
-| 1 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | ☐ |
+| 1 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | ☑ |
 | 2 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ☐ |
 | 3 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ☐ |
 | 4 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | ☐ |

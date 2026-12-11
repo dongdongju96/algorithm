@@ -6,12 +6,10 @@ https://leetcode.com/problems/contains-duplicate/
 
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        li = []
-        for i, e in enumerate(nums):
-            if e in li:
-                return True
-            li.append(e)
-        return False
+        if len(nums) == len(set(nums)):
+            return False
+        else:
+            return True
 
 
 def run_tests():
